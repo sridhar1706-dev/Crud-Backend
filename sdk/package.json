@@ -1,0 +1,9 @@
+{
+  "name": "sridhar-user-crud-sdk",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "keywords": ["sdk", "crud", "user", "nodejs"],
+  "author": "Sridhar",
+  "license": "MIT"
+}
